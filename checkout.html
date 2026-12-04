@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CelMarket | Checkout</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <aside>
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+
+                    <a class="navbar-brand logo" href="index.html">
+                        CelMarket
+                    </a>
+
+                    <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menuPrincipal"
+                        aria-controls="menuPrincipal"
+                        aria-expanded="false"
+                        aria-label="Abrir menú">
+
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto">
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-menu" href="index.html">
+                                    <i class="bi bi-phone"></i>
+                                    Catálogo
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-menu" href="contacto.html">
+                                    <i class="bi bi-envelope"></i>
+                                    Contacto
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-carrito" href="carrito.html">
+                                    <i class="bi bi-cart"></i>
+                                    Carrito (<span id="contador-carrito">0</span>)
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </div>
+            </nav>
+        </aside>
+
+        <main>
+
+            <h2 class="titulo-principal">Finalizar compra</h2>
+
+            <form id="form-checkout" novalidate>
+
+                <!-- PASO 1 - DATOS PERSONALES -->
+                <section class="datos-personales">
+                    <h3>Datos personales</h3>
+
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre completo</label>
+                        <input type="text" class="form-control" id="nombre"
+                               name="nombre" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">Correo electrónico</label>
+                        <input type="email" class="form-control" id="correo"
+                               name="correo" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="telefono" class="form-label">Teléfono</label>
+                        <input type="tel" class="form-control" id="telefono"
+                               name="telefono" required>
+                    </div>
+                </section>
+
+                <!-- PASO 2 - DATOS DE ENTREGA -->
+                <section class="datos-entrega">
+                    <h3>Datos de entrega</h3>
+
+                    <div class="mb-3">
+                        <label for="direccion" class="form-label">Dirección</label>
+                        <input type="text" class="form-control" id="direccion"
+                               name="direccion" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="distrito" class="form-label">Distrito</label>
+                        <input type="text" class="form-control" id="distrito"
+                               name="distrito" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="metodo-entrega" class="form-label">
+                            Método de entrega
+                        </label>
+
+                        <select class="form-select" id="metodo-entrega"
+                                name="metodo-entrega" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="domicilio">Entrega a domicilio</option>
+                            <option value="tienda">Recojo en tienda</option>
+                        </select>
+                    </div>
+                </section>
+
+                <!-- PASO 3 - MÉTODO DE PAGO -->
+                <section class="datos-pago">
+                    <h3>Método de pago</h3>
+
+                    <div class="mb-3">
+                        <label for="metodo-pago" class="form-label">
+                            Selecciona tu método de pago
+                        </label>
+
+                        <select class="form-select" id="metodo-pago"
+                                name="metodo-pago" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="tarjeta">Tarjeta</option>
+                            <option value="transferencia">Transferencia bancaria</option>
+                            <option value="contraentrega">Pago contra entrega</option>
+                        </select>
+                    </div>
+                </section>
+
+                <!-- PASO 4 - RESUMEN DE COMPRA -->
+                <section class="resumen-checkout">
+                    
+                    <ul id="lista-resumen-checkout"></ul>
+                    
+                    <h3>Resumen de compra</h3>
+
+                    <p>Subtotal: <span id="subtotal-checkout">S/ 0.00</span></p>
+
+                    <p>IGV: <span id="igv-checkout">S/ 0.00</span></p>
+
+                    <p>Envío: <span id="envio-checkout">S/ 0.00</span></p>
+
+                    <h4>Total: <span id="total-checkout">S/ 0.00</span></h4>
+                </section>
+
+                <!-- CONFIRMACIÓN DEL PEDIDO -->
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-circle"></i>
+                    Confirmar pedido
+                </button>
+
+                <a href="carrito.html" class="btn btn-secondary">
+                    Volver al carrito
+                </a>
+
+            </form>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CelMarket | Contacto</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+       <aside>
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+
+                    <a class="navbar-brand logo" href="index.html">
+                        CelMarket
+                    </a>
+
+                    <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menuPrincipal"
+                        aria-controls="menuPrincipal"
+                        aria-expanded="false"
+                        aria-label="Abrir menú">
+
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto">
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-menu" href="index.html">
+                                    <i class="bi bi-phone"></i>
+                                    Catálogo
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-menu" href="contacto.html">
+                                    <i class="bi bi-envelope"></i>
+                                    Contacto
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-carrito" href="carrito.html">
+                                    <i class="bi bi-cart"></i>
+                                    Carrito (<span id="contador-carrito">0</span>)
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </div>
+            </nav>
+        </aside>
+
+        <main>
+
+            <h2 class="titulo-principal">Contáctanos</h2>
+
+            <form id="form-contacto">
+
+                <div class="mb-3">
+                    <label for="nombre-contacto" class="form-label">
+                        Nombre completo
+                    </label>
+
+                    <input type="text" class="form-control"
+                           id="nombre-contacto"
+                           name="nombre"
+                           required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="correo-contacto" class="form-label">
+                        Correo electrónico
+                    </label>
+
+                    <input type="email" class="form-control"
+                           id="correo-contacto"
+                           name="correo"
+                           required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">
+                        Mensaje
+                    </label>
+
+                    <textarea class="form-control"
+                              id="mensaje"
+                              name="mensaje"
+                              rows="5"
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-send"></i>
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

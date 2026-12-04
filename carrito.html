@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CelMarket | Carrito</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <aside>
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+
+                    <a class="navbar-brand logo" href="index.html">
+                        CelMarket
+                    </a>
+
+                    <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menuPrincipal"
+                        aria-controls="menuPrincipal"
+                        aria-expanded="false"
+                        aria-label="Abrir menú">
+
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto">
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-menu" href="index.html">
+                                    <i class="bi bi-phone"></i>
+                                    Catálogo
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-menu" href="contacto.html">
+                                    <i class="bi bi-envelope"></i>
+                                    Contacto
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link btn-carrito" href="carrito.html">
+                                    <i class="bi bi-cart"></i>
+                                    Carrito (<span id="contador-carrito">0</span>)
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+
+        <main>
+            <h2 class="titulo-principal">Mi carrito</h2>
+
+            <section class="productos-agregados" id="productos-agregados">
+                <ul class="lista-productos" id="lista-productos">
+                </ul>
+            </section>
+
+            <section class="resumen" id="resumen">
+                <h3>Resumen de compra</h3>
+
+                <div class="resumen-detalle">
+                    <p>Subtotal:</p>
+                    <span id="subtotal-carrito">S/ 0.00</span>
+                </div>
+
+                <div class="resumen-detalle">
+                    <p>Costo de envío:</p>
+                    <span id="envio-carrito">S/ 15.00</span>
+                </div>
+
+                <div class="resumen-total">
+                    <p>Total:</p>
+                    <span id="total-carrito">S/ 15.00</span>
+                </div>
+
+                <a href="checkout.html" class="btn-comprar">
+                    Continuar con la compra
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </section>
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+
+</body>
+</html>
